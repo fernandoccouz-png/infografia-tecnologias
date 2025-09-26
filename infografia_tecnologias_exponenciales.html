@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía de Tecnologías Exponenciales</title>
+    <!-- Carga de Tailwind CSS para estilos rápidos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de Chart.js para gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Contenedor para asegurar que los gráficos sean responsivos y tengan altura definida */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#0052CC] uppercase">El Poder de la Tecnología Exponencial</h1>
+            <p class="text-lg md:text-xl text-[#00A2FF] mt-2">De la Disrupción a la Abundancia: Un Vistazo al Futuro</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Sección 1: Definición y Gráfico Exponencial -->
+            <section class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#0052CC] mb-4">¿Qué es una Tecnología Exponencial?</h2>
+                <p class="mb-6">Es cualquier tecnología que se digitaliza y sigue la Ley de Moore: su rendimiento se duplica aproximadamente cada 18-24 meses por el mismo costo. Este crecimiento, al principio lento y engañoso, se acelera hasta volverse disruptivo y transformar industrias completas.</p>
+                <div class="chart-container h-64 md:h-80">
+                    <canvas id="exponentialGrowthChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Sección 2: Ley de Moore -->
+            <section class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-bold text-[#0052CC] text-center">Ley de Moore en Acción</h3>
+                <div class="flex justify-around items-center mt-6 text-center">
+                    <div>
+                        <p class="text-6xl font-black text-[#00A2FF]">2x</p>
+                        <p class="font-bold">Potencia</p>
+                    </div>
+                    <div>
+                        <p class="text-6xl font-black text-[#89D5FF]">/</p>
+                    </div>
+                    <div>
+                        <p class="text-6xl font-black text-[#00A2FF]">50%</p>
+                        <p class="font-bold">Costo</p>
+                    </div>
+                </div>
+                 <p class="text-center mt-4">Este ciclo de duplicación de potencia y reducción de costos es el motor de la innovación exponencial.</p>
+            </section>
+
+            <!-- Sección 3: Digitalización -->
+            <section class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-bold text-[#0052CC] mb-4">Digitalización: El Punto de Partida</h3>
+                <p>Cuando un proceso o producto se vuelve digital, se libera de las restricciones físicas. Se convierte en información, fácil de acceder, compartir y distribuir a una velocidad y escala masivas, habilitando el crecimiento exponencial.</p>
+                <div class="text-center text-6xl mt-6 text-[#00A2FF] font-mono">
+                    <span>01</span><span>10</span><span>01</span>
+                </div>
+            </section>
+            
+            <!-- Sección 4: Convergencia (Gráfico Radar) -->
+            <section class="lg:col-span-1 md:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                 <h2 class="text-2xl font-bold text-[#0052CC] mb-4">La Convergencia es Poder</h2>
+                 <p class="mb-4">Las tecnologías exponenciales no operan de forma aislada. Su verdadera fuerza disruptiva proviene de su convergencia. La IA procesa los datos que el IoT recopila, la biología sintética se diseña con supercomputadoras y los resultados se materializan con impresión 3D.</p>
+                <div class="chart-container">
+                    <canvas id="techConvergenceChart"></canvas>
+                </div>
+            </section>
+            
+            <!-- Sección 5: Las 6 "D" -->
+            <section class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#0052CC] mb-4">El Camino de la Disrupción: Las 6 "D"</h2>
+                <p class="mb-6">Peter Diamandis describe un patrón que siguen las tecnologías exponenciales para transformar los mercados.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 text-center">
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#89D5FF]">
+                        <p class="text-2xl mb-2">1️⃣</p><p class="font-bold">Digitalización</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#89D5FF]">
+                        <p class="text-2xl mb-2">2️⃣</p><p class="font-bold">Decepción</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#00A2FF]">
+                        <p class="text-2xl mb-2">3️⃣</p><p class="font-bold">Disrupción</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#00A2FF]">
+                        <p class="text-2xl mb-2">4️⃣</p><p class="font-bold">Desmonetización</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#0052CC]">
+                        <p class="text-2xl mb-2">5️⃣</p><p class="font-bold">Desmaterialización</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border border-[#0052CC]">
+                        <p class="text-2xl mb-2">6️⃣</p><p class="font-bold">Democratización</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 6: Gemelo Digital -->
+            <section class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#0052CC] mb-4">Aplicación Práctica: El Gemelo Digital</h2>
+                <p class="mb-6">La convergencia de IA y IoT permite crear un "Gemelo Digital": una réplica virtual de un objeto, proceso o persona. Este modelo se alimenta de datos en tiempo real para simular, predecir y optimizar el comportamiento de su contraparte física, permitiendo una gestión proactiva y automatizada.</p>
+                <div class="flex flex-col md:flex-row items-center justify-around text-center p-4">
+                    <div class="flex flex-col items-center">
+                        <div class="text-4xl">🌍</div>
+                        <p class="font-bold mt-2">Mundo Físico</p>
+                        <p class="text-sm">Sensores (IoT) recopilan datos</p>
+                    </div>
+                    <div class="text-4xl font-bold text-[#00A2FF] my-4 md:my-0 md:mx-8">➡️</div>
+                    <div class="flex flex-col items-center">
+                        <div class="text-4xl">💻</div>
+                        <p class="font-bold mt-2">Gemelo Digital</p>
+                        <p class="text-sm">IA procesa, simula y predice</p>
+                    </div>
+                    <div class="text-4xl font-bold text-[#00A2FF] my-4 md:my-0 md:mx-8">➡️</div>
+                     <div class="flex flex-col items-center">
+                        <div class="text-4xl">🤖</div>
+                        <p class="font-bold mt-2">Acción Automatizada</p>
+                        <p class="text-sm">Optimización y control autónomo</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección 7: Impresión 3D (Gráfico Donut) -->
+            <section class="md:col-span-1 lg:col-span-1 bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-bold text-[#0052CC] mb-4">Impacto de la Impresión 3D</h3>
+                <p class="mb-4">La manufactura aditiva desmaterializa las cadenas de suministro. La complejidad es gratuita, permitiendo la personalización masiva de productos.</p>
+                <div class="chart-container">
+                    <canvas id="printingImpactChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Sección 8: Potencial Disruptivo (Gráfico Burbujas) -->
+            <section class="md:col-span-1 lg:col-span-2 bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-bold text-[#0052CC] mb-4">Potencial Disruptivo por Sector</h3>
+                <p class="mb-4">El tamaño de la burbuja representa el valor potencial de mercado que podría ser transformado por la convergencia de tecnologías exponenciales en los próximos 10 años.</p>
+                 <div class="chart-container h-64 md:h-80">
+                    <canvas id="disruptionBubbleChart"></canvas>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN GEMINI API - GENERADOR DE IDEAS -->
+            <section class="lg:col-span-3 bg-white rounded-lg shadow-xl p-6 border-t-4 border-[#0052CC]">
+                <h2 class="text-2xl font-bold text-[#0052CC] mb-4 flex items-center">
+                    <span class="mr-2 text-3xl">✨</span> Generador de Ideas de Convergencia
+                </h2>
+                <p class="mb-4 text-gray-600">Selecciona dos tecnologías para generar una idea de producto disruptivo basada en su convergencia. (Impulsado por Gemini)</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <select id="tech1" class="p-3 border border-gray-300 rounded-lg focus:ring-[#0052CC] focus:border-[#0052CC]">
+                        <option value="">Selecciona Tecnología 1</option>
+                        <option value="Inteligencia Artificial (IA)">Inteligencia Artificial (IA)</option>
+                        <option value="Internet de las Cosas (IoT)">Internet de las Cosas (IoT)</option>
+                        <option value="Impresión 3D">Impresión 3D</option>
+                        <option value="Biología Sintética">Biología Sintética</option>
+                        <option value="Realidad Virtual/Aumentada (RV/RA)">Realidad Virtual/Aumentada (RV/RA)</option>
+                        <option value="Robótica Avanzada">Robótica Avanzada</option>
+                    </select>
+                    
+                    <select id="tech2" class="p-3 border border-gray-300 rounded-lg focus:ring-[#0052CC] focus:border-[#0052CC]">
+                        <option value="">Selecciona Tecnología 2</option>
+                        <option value="Inteligencia Artificial (IA)">Inteligencia Artificial (IA)</option>
+                        <option value="Internet de las Cosas (IoT)">Internet de las Cosas (IoT)</option>
+                        <option value="Impresión 3D">Impresión 3D</option>
+                        <option value="Biología Sintética">Biología Sintética</option>
+                        <option value="Realidad Virtual/Aumentada (RV/RA)">Realidad Virtual/Aumentada (RV/RA)</option>
+                        <option value="Robótica Avanzada">Robótica Avanzada</option>
+                    </select>
+                    
+                    <button id="generateIdeaButton" 
+                            class="p-3 bg-[#00A2FF] text-white font-bold rounded-lg hover:bg-[#007ACF] transition duration-300 disabled:bg-gray-400">
+                        Generar Idea ✨
+                    </button>
+                </div>
+                
+                <div id="ideaResult" class="mt-4 p-4 bg-blue-50 border-l-4 border-[#00A2FF] text-gray-700 hidden">
+                    <!-- Aquí se mostrará la idea generada -->
+                </div>
+                <div id="ideaLoading" class="mt-4 text-center text-[#0052CC] font-semibold hidden">
+                    Cargando ideas...
+                </div>
+                <div id="ideaError" class="mt-4 p-3 bg-red-100 border border-red-400 text-red-700 rounded-lg hidden">
+                    <!-- Aquí se mostrarán errores -->
+                </div>
+            </section>
+            
+             <!-- SECCIÓN GEMINI API - DEFINICIÓN RÁPIDA -->
+            <section class="lg:col-span-3 bg-white rounded-lg shadow-xl p-6 border-t-4 border-[#89D5FF]">
+                <h2 class="text-2xl font-bold text-[#0052CC] mb-4 flex items-center">
+                    <span class="mr-2 text-3xl">✨</span> Definición Rápida de Conceptos
+                </h2>
+                <p class="mb-4 text-gray-600">Busca una definición concisa de cualquier término relacionado con tecnología exponencial.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input type="text" id="definitionInput" placeholder="Ej: Computación Cuántica" class="flex-grow p-3 border border-gray-300 rounded-lg focus:ring-[#0052CC] focus:border-[#0052CC]">
+                    <button id="defineButton" 
+                            class="p-3 bg-[#89D5FF] text-gray-800 font-bold rounded-lg hover:bg-[#68B2DD] transition duration-300 disabled:bg-gray-400">
+                        Definir ✨
+                    </button>
+                </div>
+                
+                <div id="definitionResult" class="mt-4 p-4 bg-gray-50 border-l-4 border-[#89D5FF] text-gray-700 hidden">
+                    <!-- Aquí se mostrará la definición generada -->
+                </div>
+                <div id="definitionLoading" class="mt-4 text-center text-[#0052CC] font-semibold hidden">
+                    Buscando definición...
+                </div>
+                <div id="definitionError" class="mt-4 p-3 bg-red-100 border border-red-400 text-red-700 rounded-lg hidden">
+                    <!-- Aquí se mostrarán errores -->
+                </div>
+            </section>
+
+
+        </main>
+    </div>
+
+<script>
+    // Constantes para la API de Gemini
+    const API_KEY = ""; // Canvas proporcionará automáticamente la clave
+    const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=" + API_KEY;
+    const MAX_RETRIES = 5;
+    const INITIAL_BACKOFF_MS = 1000;
+
+    /**
+     * Ejecuta la llamada a la API de Gemini con retroceso exponencial.
+     * @param {Object} payload - El cuerpo de la solicitud para la API generateContent.
+     * @returns {Promise<Object>} La respuesta JSON analizada de la API.
+     */
+    async function fetchWithBackoff(payload) {
+        for (let i = 0; i < MAX_RETRIES; i++) {
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (response.ok) {
+                    return await response.json();
+                } else if (response.status === 429 && i < MAX_RETRIES - 1) {
+                    // Demasiadas solicitudes, reintentar con retroceso exponencial
+                    const delay = INITIAL_BACKOFF_MS * Math.pow(2, i) + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                } else {
+                    const errorBody = await response.json();
+                    throw new Error(`Error de API ${response.status}: ${errorBody.error?.message || 'Error desconocido'}`);
+                }
+            } catch (error) {
+                if (i === MAX_RETRIES - 1) {
+                    throw new Error(`No se pudo obtener la respuesta de la API de Gemini después de ${MAX_RETRIES} intentos: ${error.message}`);
+                }
+                // Si el error no es 429, aplicamos retroceso por problemas de red o transitorios
+                const delay = INITIAL_BACKOFF_MS * Math.pow(2, i) + Math.random() * 1000;
+                await new Promise(resolve => setTimeout(resolve, delay));
+            }
+        }
+    }
+
+    // --- GRÁFICOS Y FUNCIONES DE INICIALIZACIÓN ---
+
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        // Función para asegurar que el título del tooltip sea simple.
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        // Función para dividir las etiquetas largas en varias líneas (para gráfico de radar).
+        const processLabels = (labels) => {
+            const wrapLength = 16;
+            return labels.map(label => {
+                if (typeof label === 'string' && label.length > wrapLength) {
+                    const words = label.split(' ');
+                    const newLabel = [];
+                    let currentLine = '';
+                    words.forEach(word => {
+                        if ((currentLine.length + word.length + 1) > wrapLength && currentLine.length > 0) {
+                            newLabel.push(currentLine.trim());
+                            currentLine = '';
+                        }
+                        currentLine += word + ' ';
+                    });
+                    newLabel.push(currentLine.trim());
+                    return newLabel.length > 1 ? newLabel : label;
+                }
+                return label;
+            });
+        };
+
+        // Colores de la paleta (azules brillantes)
+        const brilliantBlues = {
+            primary: '#0052CC', // Azul primario
+            secondary: '#00A2FF', // Azul secundario
+            accent: '#89D5FF', // Azul acento
+            light: '#B2E5FF', // Azul claro
+            dark: '#002B80' // Azul oscuro
+        };
+
+        // 1. Gráfico de Crecimiento Exponencial vs Lineal
+        new Chart(document.getElementById('exponentialGrowthChart'), {
+            type: 'line',
+            data: {
+                labels: ['Año 1', 'Año 2', 'Año 3', 'Año 4', 'Año 5', 'Año 6', 'Año 7'],
+                datasets: [{
+                    label: 'Crecimiento Lineal',
+                    data: [1, 2, 3, 4, 5, 6, 7],
+                    borderColor: brilliantBlues.accent,
+                    backgroundColor: brilliantBlues.accent + '33',
+                    fill: false,
+                    borderDash: [5, 5],
+                }, {
+                    label: 'Crecimiento Exponencial',
+                    data: [1, 2, 4, 8, 16, 32, 64],
+                    borderColor: brilliantBlues.primary,
+                    backgroundColor: brilliantBlues.primary + '33',
+                    fill: true,
+                    tension: 0.1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: { callbacks: { title: tooltipTitleCallback } },
+                    legend: { position: 'top' }
+                },
+                scales: {
+                    y: { beginAtZero: true }
+                }
+            }
+        });
+        
+        // 2. Gráfico de Convergencia (Radar)
+        new Chart(document.getElementById('techConvergenceChart'), {
+            type: 'radar',
+            data: {
+                labels: processLabels(['Inteligencia Artificial', 'Sensores (IoT)', 'Impresión 3D', 'Biología Sintética', 'Robótica']),
+                datasets: [{
+                    label: 'Nivel de Impacto Actual',
+                    data: [9, 8, 7, 5, 8],
+                    backgroundColor: brilliantBlues.primary + '80',
+                    borderColor: brilliantBlues.primary,
+                    pointBackgroundColor: brilliantBlues.primary
+                }, {
+                    label: 'Potencial a 5 Años',
+                    data: [10, 10, 9, 8, 9],
+                    backgroundColor: brilliantBlues.secondary + '80',
+                    borderColor: brilliantBlues.secondary,
+                    pointBackgroundColor: brilliantBlues.secondary
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: { callbacks: { title: tooltipTitleCallback } },
+                    legend: { position: 'top' }
+                },
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(0, 0, 0, 0.1)' },
+                        grid: { color: 'rgba(0, 0, 0, 0.1)' },
+                        pointLabels: { font: { size: 10 } },
+                        suggestedMin: 0,
+                        suggestedMax: 10
+                    }
+                }
+            }
+        });
+
+        // 3. Gráfico de Impacto de Impresión 3D (Donut)
+        new Chart(document.getElementById('printingImpactChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Prototipado Rápido', 'Manufactura Final', 'Personalización Masiva'],
+                datasets: [{
+                    data: [45, 35, 20],
+                    backgroundColor: [brilliantBlues.primary, brilliantBlues.secondary, brilliantBlues.accent],
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: { callbacks: { title: tooltipTitleCallback } },
+                    legend: { position: 'top' },
+                }
+            }
+        });
+        
+        // 4. Gráfico de Potencial Disruptivo (Burbujas)
+        new Chart(document.getElementById('disruptionBubbleChart'), {
+            type: 'bubble',
+            data: {
+                datasets: [{
+                    label: 'Salud',
+                    data: [{ x: 20, y: 30, r: 25 }],
+                    backgroundColor: brilliantBlues.primary + 'B3'
+                }, {
+                    label: 'Logística',
+                    data: [{ x: 40, y: 50, r: 22 }],
+                    backgroundColor: brilliantBlues.secondary + 'B3'
+                }, {
+                    label: 'Manufactura',
+                    data: [{ x: 60, y: 25, r: 30 }],
+                    backgroundColor: brilliantBlues.dark + 'B3'
+                },{
+                    label: 'Finanzas',
+                    data: [{ x: 75, y: 55, r: 18 }],
+                    backgroundColor: brilliantBlues.accent + 'B3'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: { callbacks: { title: tooltipTitleCallback } },
+                    legend: { position: 'top' },
+                },
+                scales: {
+                    y: { display: false },
+                    x: { display: false }
+                }
+            }
+        });
+        
+        // --- LÓGICA DE GENERADOR DE IDEAS (GEMINI API) ---
+        
+        const tech1Select = document.getElementById('tech1');
+        const tech2Select = document.getElementById('tech2');
+        const generateButton = document.getElementById('generateIdeaButton');
+        const ideaResultDiv = document.getElementById('ideaResult');
+        const ideaLoadingDiv = document.getElementById('ideaLoading');
+        const ideaErrorDiv = document.getElementById('ideaError');
+
+        // Manejador de clic para el generador de ideas
+        generateButton.addEventListener('click', async () => {
+            const tech1 = tech1Select.value;
+            const tech2 = tech2Select.value;
+
+            // Limpiar resultados anteriores
+            ideaResultDiv.classList.add('hidden');
+            ideaErrorDiv.classList.add('hidden');
+            ideaResultDiv.innerHTML = '';
+            ideaErrorDiv.innerHTML = '';
+
+            if (!tech1 || !tech2) {
+                ideaErrorDiv.textContent = 'Por favor, selecciona dos tecnologías para generar una idea.';
+                ideaErrorDiv.classList.remove('hidden');
+                return;
+            }
+            if (tech1 === tech2) {
+                ideaErrorDiv.textContent = 'Las tecnologías deben ser diferentes para crear una convergencia.';
+                ideaErrorDiv.classList.remove('hidden');
+                return;
+            }
+
+            // Mostrar estado de carga
+            generateButton.disabled = true;
+            ideaLoadingDiv.classList.remove('hidden');
+
+            const systemPrompt = `Eres un futurista y estratega de innovación. Tu tarea es generar una idea de producto o servicio disruptivo basada en la convergencia de dos tecnologías exponenciales. El resultado debe ser una respuesta concisa de un solo párrafo, creativa y enfocada en el impacto. Responde siempre en español.`;
+            
+            const userQuery = `Genera una idea de producto o servicio que combine: "${tech1}" y "${tech2}". La idea debe ser altamente disruptiva.`;
+            
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                tools: [{ "google_search": {} }], // Usar Google Search para grounding de información actual
+            };
+
+            try {
+                const result = await fetchWithBackoff(payload);
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                
+                if (text) {
+                    ideaResultDiv.innerHTML = `<strong>Idea de Producto:</strong> ${text}`;
+                    ideaResultDiv.classList.remove('hidden');
+                } else {
+                    ideaErrorDiv.textContent = 'No se pudo generar una idea. Inténtalo de nuevo.';
+                    ideaErrorDiv.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                ideaErrorDiv.textContent = `Error al conectar con la IA: ${error.message}`;
+                ideaErrorDiv.classList.remove('hidden');
+            } finally {
+                // Ocultar estado de carga y habilitar botón
+                ideaLoadingDiv.classList.add('hidden');
+                generateButton.disabled = false;
+            }
+        });
+        
+        // --- LÓGICA DE DEFINICIÓN RÁPIDA (GEMINI API) ---
+        
+        const definitionInput = document.getElementById('definitionInput');
+        const defineButton = document.getElementById('defineButton');
+        const definitionResultDiv = document.getElementById('definitionResult');
+        const definitionLoadingDiv = document.getElementById('definitionLoading');
+        const definitionErrorDiv = document.getElementById('definitionError');
+        
+        // Manejador de clic para la definición rápida
+        defineButton.addEventListener('click', async () => {
+            const query = definitionInput.value.trim();
+
+            // Limpiar resultados anteriores
+            definitionResultDiv.classList.add('hidden');
+            definitionErrorDiv.classList.add('hidden');
+            definitionResultDiv.innerHTML = '';
+            definitionErrorDiv.innerHTML = '';
+
+            if (!query) {
+                definitionErrorDiv.textContent = 'Por favor, ingresa un término para definir.';
+                definitionErrorDiv.classList.remove('hidden');
+                return;
+            }
+
+            // Mostrar estado de carga
+            defineButton.disabled = true;
+            definitionLoadingDiv.classList.remove('hidden');
+
+            const systemPrompt = `Eres un experto en tecnología exponencial. Tu tarea es proporcionar una definición concisa y precisa de un solo párrafo (máximo 3 oraciones) sobre cualquier concepto tecnológico. Mantente objetivo y usa lenguaje técnico apropiado. Responde siempre en español.`;
+            
+            const userQuery = `Define de forma concisa: "${query}"`;
+            
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                tools: [{ "google_search": {} }], // Usar Google Search para grounding de información
+            };
+
+            try {
+                const result = await fetchWithBackoff(payload);
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                
+                if (text) {
+                    definitionResultDiv.innerHTML = `<strong>${query}:</strong> ${text}`;
+                    definitionResultDiv.classList.remove('hidden');
+                } else {
+                    definitionErrorDiv.textContent = 'No se pudo encontrar una definición. Inténtalo con otro término.';
+                    definitionErrorDiv.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                definitionErrorDiv.textContent = `Error al conectar con la IA: ${error.message}`;
+                definitionErrorDiv.classList.remove('hidden');
+            } finally {
+                // Ocultar estado de carga y habilitar botón
+                definitionLoadingDiv.classList.add('hidden');
+                defineButton.disabled = false;
+            }
+        });
+    });
+
+</script>
+</body>
+</html>
